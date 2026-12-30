@@ -48,6 +48,6 @@ tmj₁ = {!!}
 tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Σ ℕ 𝔽)
 tmjLB = {!!}
 
-as : List Lerpinsle → Bin
+as : List Lerpinsle → String ⊎ Bin
 as = {!!} ∘′ tmjLB ∘′ tmj₁
 \end{code}
