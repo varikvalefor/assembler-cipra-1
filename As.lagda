@@ -59,7 +59,8 @@ open import Data.Sum.Categorical.Left
 inj₁s : ∀ {a b} → {A : Set a} → {B : Set b}
       → List $ A ⊎ B
       → List A
-inj₁s = {!!}
+inj₁s 𝕃.[] = {!!}
+inj₁s (x 𝕃.∷ xs) = {!!}
 
 inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
       → List $ A ⊎ B
