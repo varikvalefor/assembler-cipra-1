@@ -34,6 +34,14 @@ open import Data.Product
   using (
     Σ
   )
+open import Category.Monad
+  using (
+    RawMonad
+  )
+open import Data.Sum.Categorical.Left
+  as ⊎CL
+  using (
+  )
 
 Lerpinsle : Set
 Lerpinsle = List ℕ
@@ -53,5 +61,7 @@ tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Σ ℕ 𝔽)
 tmjLB = {!!}
 
 as : List Lerpinsle → String ⊎ Bin
-as = λ l → tmj₁ l ▹_ $ ⊎.[_,_]′ ⊎.inj₁ $ ⊎.[_,_]′ ⊎.inj₁ {!!} ∘′ tmjLB
+as = {!!} <=< tmjLB <=< tmj₁
+  where
+  open RawMonad (⊎CL.monad _ _)
 \end{code}
