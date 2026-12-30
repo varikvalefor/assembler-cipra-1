@@ -104,9 +104,10 @@ module tmjLB (r : Arch) where
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
   decode x = Arch.decode r (Midju₁.ins x) >>= ⊎.inj₂ ∘′ tcitygau
     where
+    idx = Midju₁.idx x
     tcitygau : List Opcode → List $ Midju₁ r Opcode
     tcitygau 𝕃.[] = 𝕃.[]
-    tcitygau (z 𝕃.∷ zs) = record {tcita = tcita; ins = z; idx = {!!}} 𝕃.∷ 𝕃.map f zs
+    tcitygau (z 𝕃.∷ zs) = record {tcita = tcita; ins = z; idx = idx} 𝕃.∷ 𝕃.map f zs
       where
       tcita = Midju₁.tcita x
       f = λ z → record {tcita = Maybe.nothing; ins = z; idx = {!!}}
