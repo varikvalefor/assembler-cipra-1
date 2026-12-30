@@ -83,7 +83,8 @@ tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
 
 module tmjLB (r : Arch) where
-  summ : List $ Err ⊎ List (Midju₁ r Opcode) → Err ⊎ List (Midju₁ r Opcode)
+  summ : let X = Err ⊎ List (Midju₁ r Opcode) in
+         List X → X
   summ x = if (𝕃.null $ inj₁s x) ops errs
     where
     ops = ⊎.inj₂ $ 𝕃.concat $ inj₂s x
