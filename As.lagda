@@ -99,7 +99,7 @@ module tmjLB (r : Arch) where
 tmjLB = tmjLB.main
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
-as r = {!!} <=< tmjLB r <=< tmj₁ r
+as r = {!!} ∘′ tmjLB r <=< tmj₁ r
   where
   open RawMonad (⊎CL.monad _ _)
 \end{code}
