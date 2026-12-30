@@ -88,6 +88,7 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
     tcita : Maybe Lerpinsle
     ins : A
+    idx : ℕ
 
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
@@ -105,10 +106,10 @@ module tmjLB (r : Arch) where
     where
     tcitygau : List Opcode → List $ Midju₁ r Opcode
     tcitygau 𝕃.[] = 𝕃.[]
-    tcitygau (z 𝕃.∷ zs) = record {tcita = tcita; ins = z} 𝕃.∷ 𝕃.map f zs
+    tcitygau (z 𝕃.∷ zs) = record {tcita = tcita; ins = z; idx = {!!}} 𝕃.∷ 𝕃.map f zs
       where
       tcita = Midju₁.tcita x
-      f = λ x → record {tcita = Maybe.nothing; ins = x}
+      f = λ x → record {tcita = Maybe.nothing; ins = x; idx = {!!}}
     open RawMonad (⊎CL.monad _ _)
     
 
