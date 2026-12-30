@@ -63,7 +63,10 @@ tmj₁ : (r : Arch) → List Lerpinsle → String ⊎ List (Midju₁ r Lerpinsle
 tmj₁ = {!!}
 
 tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → String ⊎ List (Midju₁ r Opcode)
-tmjLB = {!!}
+tmjLB = λ r → {!!} ∘′ Data.List.map (decode r)
+  where
+  decode : (r : Arch) → Midju₁ r Lerpinsle → String ⊎ List (Midju₁ r Opcode)
+  decode = {!!}
 
 as : Arch → List Lerpinsle → String ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
