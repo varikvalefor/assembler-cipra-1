@@ -49,7 +49,9 @@ Lerpinsle = List ℕ
 Opcode : Set
 Opcode = Σ ℕ 𝔽
 
-record Midju₁ {a} (A : Set a) : Set a where
+record Arch : Set where
+
+record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
     tcita : Lerpinsle
     ins : A
@@ -57,14 +59,14 @@ record Midju₁ {a} (A : Set a) : Set a where
 Bin : Set
 Bin = {!!}
 
-tmj₁ : List Lerpinsle → String ⊎ List (Midju₁ Lerpinsle)
+tmj₁ : (r : Arch) → List Lerpinsle → String ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
 
-tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ Opcode)
+tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → String ⊎ List (Midju₁ r Opcode)
 tmjLB = {!!}
 
-as : List Lerpinsle → String ⊎ Bin
-as = {!!} <=< tmjLB <=< tmj₁
+as : Arch → List Lerpinsle → String ⊎ Bin
+as r = {!!} <=< tmjLB r <=< tmj₁ r
   where
   open RawMonad (⊎CL.monad _ _)
 \end{code}
