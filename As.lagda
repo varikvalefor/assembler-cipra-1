@@ -92,7 +92,7 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
     tcita : Maybe Lerpinsle
     ins : A
-    idx : ℕ
+    idx : ℕ -- .i se meirmoi fo lo'i lerpinsle je ke se pruce
 
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
