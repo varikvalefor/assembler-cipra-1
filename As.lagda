@@ -87,7 +87,9 @@ tmjLB r = summ ∘′ Data.List.map decode
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
   decode = {!!}
   summ : List $ _ ⊎ _ → Err ⊎ List _
-  summ x = if (Data.List.null $ inj₁s x) (⊎.inj₂ $ Data.List.concat $ inj₂s x) $ ⊎.inj₁ (Data.List.concat $ inj₁s x)
+  summ x = if (Data.List.null $ inj₁s x) (ops) $ ⊎.inj₁ (Data.List.concat $ inj₁s x)
+    where
+    ops = ⊎.inj₂ $ Data.List.concat $ inj₂s x
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
