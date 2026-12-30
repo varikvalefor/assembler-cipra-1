@@ -49,6 +49,11 @@ open import Data.Sum.Categorical.Left
   using (
   )
 
+inj₁s : ∀ {a b} → {A : Set a} → {B : Set b}
+      → List $ A ⊎ B
+      → List A
+inj₁s = {!!}
+
 inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
       → List $ A ⊎ B
       → List B
@@ -84,10 +89,6 @@ tmjLB r = summ ∘′ Data.List.map decode
   summ : List $ _ ⊎ _ → Err ⊎ List _
   summ = λ x → if (Data.List.null $ inj₁s x) (⊎.inj₂ $ Data.List.concat $ inj₂s x) $ ⊎.inj₁ (Data.List.concat $ inj₁s x)
     where
-    inj₁s : ∀ {a b} → {A : Set a} → {B : Set b}
-          → List $ A ⊎ B
-          → List A
-    inj₁s = {!!}
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
