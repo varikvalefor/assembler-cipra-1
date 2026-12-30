@@ -49,6 +49,11 @@ open import Data.Sum.Categorical.Left
   using (
   )
 
+inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
+      → List $ A ⊎ B
+      → List B
+inj₂s = {!!}
+
 Lerpinsle : Set
 Lerpinsle = List ℕ
 
@@ -83,10 +88,6 @@ tmjLB r = summ ∘′ Data.List.map decode
           → List $ A ⊎ B
           → List A
     inj₁s = {!!}
-    inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
-          → List $ A ⊎ B
-          → List B
-    inj₂s = {!!}
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
