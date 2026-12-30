@@ -97,9 +97,11 @@ module tmjLB (r : Arch) where
     errs = ⊎.inj₁ $ 𝕃.concat $ inj₁s x
 
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
-  decode = λ x → Arch.decode r (Midju₁.ins x) >>= ⊎.inj₂ ∘′ {!!}
+  decode = λ x → Arch.decode r (Midju₁.ins x) >>= ⊎.inj₂ ∘′ tcitygau x
     where
     open RawMonad (⊎CL.monad _ _)
+    tcitygau : Midju₁ r Lerpinsle → List Opcode → List $ Midju₁ r Opcode
+    tcitygau = {!!}
     
 
   main : List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
