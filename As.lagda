@@ -60,7 +60,7 @@ Bin = {!!}
 tmj₁ : List Lerpinsle → String ⊎ List (Midju₁ Lerpinsle)
 tmj₁ = {!!}
 
-tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Opcode)
+tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ Opcode)
 tmjLB = {!!}
 
 as : List Lerpinsle → String ⊎ Bin
