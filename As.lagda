@@ -18,6 +18,7 @@ open import Data.Fin
     Fin to 𝔽
   )
 open import Data.Sum
+  as ⊎
   using (
     _⊎_
   )
@@ -52,5 +53,5 @@ tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Σ ℕ 𝔽)
 tmjLB = {!!}
 
 as : List Lerpinsle → String ⊎ Bin
-as = λ l → tmj₁ l ▹_ $ Data.Sum.[_,_]′ Data.Sum.inj₁ $ Data.Sum.[_,_]′ Data.Sum.inj₁ {!!} ∘′ tmjLB
+as = λ l → tmj₁ l ▹_ $ ⊎.[_,_]′ ⊎.inj₁ $ ⊎.[_,_]′ ⊎.inj₁ {!!} ∘′ tmjLB
 \end{code}
