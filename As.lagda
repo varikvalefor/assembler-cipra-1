@@ -22,6 +22,12 @@ open import Data.Sum
   using (
     _⊎_
   )
+open import Data.Bool
+  using (
+  )
+  renaming (
+    if_then_else_ to if
+  )
 open import Data.List
   using (
     List
@@ -71,7 +77,16 @@ tmjLB r = summ ∘′ Data.List.map decode
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
   decode = {!!}
   summ : List $ _ ⊎ _ → Err ⊎ List _
-  summ = {!!}
+  summ = λ x → if (Data.List.null $ inj₁s x) (⊎.inj₂ $ Data.List.concat $ inj₂s x) $ ⊎.inj₁ (Data.List.concat $ inj₁s x)
+    where
+    inj₁s : ∀ {a b} → {A : Set a} → {B : Set b}
+          → List $ A ⊎ B
+          → List A
+    inj₁s = {!!}
+    inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
+          → List $ A ⊎ B
+          → List B
+    inj₂s = {!!}
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
