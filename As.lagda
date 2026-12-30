@@ -93,7 +93,6 @@ module tmjLB (r : Arch) where
 
   main : List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
   main = summ ∘′ Data.List.map decode
-    where
 
 tmjLB = tmjLB.main
 
