@@ -59,7 +59,9 @@ inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
       → List $ A ⊎ B
       → List B
 inj₂s = {!!}
+\end{code}
 
+\begin{code}
 Lerpinsle : Set
 Lerpinsle = List ℕ
 
