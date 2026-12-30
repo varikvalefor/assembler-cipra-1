@@ -116,6 +116,7 @@ module tmjLB (r : Arch) where
 
   main : List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
   main = summ ∘′ 𝕃.map decode
+  -- ^ TODO: .i xu la'oi .map. banzuka fi tu'a la'o zoi. c.j .zoi.
 
 tmjLB = tmjLB.main
 
