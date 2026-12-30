@@ -46,6 +46,9 @@ open import Data.Sum.Categorical.Left
 Lerpinsle : Set
 Lerpinsle = List ℕ
 
+Opcode : Set
+Opcode = Σ ℕ 𝔽
+
 record Midju₁ {a} (A : Set a) : Set a where
   field
     tcita : Lerpinsle
@@ -57,7 +60,7 @@ Bin = {!!}
 tmj₁ : List Lerpinsle → String ⊎ List (Midju₁ Lerpinsle)
 tmj₁ = {!!}
 
-tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Σ ℕ 𝔽)
+tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Opcode)
 tmjLB = {!!}
 
 as : List Lerpinsle → String ⊎ Bin
