@@ -8,9 +8,19 @@ open import Data.Nat
   using (
     ℕ
   )
+open import Data.Fin
+  using (
+  )
+  renaming (
+    Fin to 𝔽
+  )
 open import Data.List
   using (
     List
+  )
+open import Data.Product
+  using (
+    Σ
   )
 
 Lerpinsle : Set
@@ -27,6 +37,9 @@ Bin = {!!}
 tmj₁ : List Lerpinsle → List (Midju₁ Lerpinsle)
 tmj₁ = {!!}
 
+tmjLB : List (Midju₁ Lerpinsle) → List (Midju₁ $ Σ ℕ 𝔽)
+tmjLB = {!!}
+
 as : List Lerpinsle → Bin
-as = {!!} ∘′ tmj₁
+as = {!!} ∘′ tmjLB ∘′ tmj₁
 \end{code}
