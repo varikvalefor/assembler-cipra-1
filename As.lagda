@@ -81,16 +81,19 @@ Bin = {!!}
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
 
-tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
-tmjLB r = summ ∘′ Data.List.map decode
-  where
-  decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
-  decode = {!!}
-  summ : List $ _ ⊎ _ → Err ⊎ List _
-  summ x = if (Data.List.null $ inj₁s x) ops errs
+module tmjLB where
+  main : (r : Arch) → List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
+  main r = summ ∘′ Data.List.map decode
     where
-    ops = ⊎.inj₂ $ Data.List.concat $ inj₂s x
-    errs = ⊎.inj₁ $ Data.List.concat $ inj₁s x
+    decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
+    decode = {!!}
+    summ : List $ _ ⊎ _ → Err ⊎ List _
+    summ x = if (Data.List.null $ inj₁s x) ops errs
+      where
+      ops = ⊎.inj₂ $ Data.List.concat $ inj₂s x
+      errs = ⊎.inj₁ $ Data.List.concat $ inj₁s x
+
+tmjLB = tmjLB.main
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
