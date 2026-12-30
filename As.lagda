@@ -88,11 +88,12 @@ module tmjLB (r : Arch) where
     ops = ⊎.inj₂ $ Data.List.concat $ inj₂s x
     errs = ⊎.inj₁ $ Data.List.concat $ inj₁s x
 
+  decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
+  decode = {!!}
+
   main : List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
   main = summ ∘′ Data.List.map decode
     where
-    decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
-    decode = {!!}
 
 tmjLB = tmjLB.main
 
