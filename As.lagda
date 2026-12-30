@@ -73,15 +73,15 @@ Err = List String
 Opcode : Set
 Opcode = Σ ℕ 𝔽
 
+Bin : Set
+Bin = {!!}
+
 record Arch : Set where
 
 record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
     tcita : Lerpinsle
     ins : A
-
-Bin : Set
-Bin = {!!}
 
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
