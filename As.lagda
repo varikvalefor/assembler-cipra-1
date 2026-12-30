@@ -67,6 +67,9 @@ inj₂s = {!!}
 Lerpinsle : Set
 Lerpinsle = List ℕ
 
+Err : Set
+Err = List String
+
 Opcode : Set
 Opcode = Σ ℕ 𝔽
 
@@ -76,9 +79,6 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
     tcita : Lerpinsle
     ins : A
-
-Err : Set
-Err = List String
 
 Bin : Set
 Bin = {!!}
