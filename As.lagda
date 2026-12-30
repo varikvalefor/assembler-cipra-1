@@ -33,6 +33,10 @@ open import Data.List
   using (
     List
   )
+open import Data.Maybe
+  using (
+    Maybe
+  )
 open import Data.String
   using (
     String
@@ -82,7 +86,7 @@ record Arch : Set where
 
 record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
-    tcita : Lerpinsle
+    tcita : Maybe Lerpinsle
     ins : A
 
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
