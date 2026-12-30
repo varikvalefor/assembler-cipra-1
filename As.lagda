@@ -78,7 +78,7 @@ Bin = {!!}
 
 record Arch : Set where
   field
-    decode : Lerpinsle → Err ⊎ Opcode
+    decode : Lerpinsle → Err ⊎ List Opcode
 
 record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
