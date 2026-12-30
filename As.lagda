@@ -101,7 +101,8 @@ module tmjLB (r : Arch) where
     where
     open RawMonad (⊎CL.monad _ _)
     tcitygau : Midju₁ r Lerpinsle → List Opcode → List $ Midju₁ r Opcode
-    tcitygau = {!!}
+    tcitygau _ 𝕃.[] = 𝕃.[]
+    tcitygau x (z 𝕃.∷ zs) = record {tcita = Midju₁.tcita x; ins = z} 𝕃.∷ {!!}
     
 
   main : List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
