@@ -110,7 +110,7 @@ module tmjLB (r : Arch) where
     tcitygau (z 𝕃.∷ zs) = record {tcita = tcita; ins = z; idx = idx} 𝕃.∷ 𝕃.map f zs
       where
       tcita = Midju₁.tcita x
-      f = λ z → record {tcita = Maybe.nothing; ins = z; idx = {!!}}
+      f = λ z → record {tcita = Maybe.nothing; ins = z; idx = idx}
     open RawMonad (⊎CL.monad _ _)
     
 
