@@ -29,6 +29,7 @@ open import Data.Bool
     if_then_else_ to if
   )
 open import Data.List
+  as 𝕃
   using (
     List
   )
@@ -83,16 +84,16 @@ tmj₁ = {!!}
 
 module tmjLB (r : Arch) where
   summ : List $ Err ⊎ List (Midju₁ r Opcode) → Err ⊎ List (Midju₁ r Opcode)
-  summ x = if (Data.List.null $ inj₁s x) ops errs
+  summ x = if (𝕃.null $ inj₁s x) ops errs
     where
-    ops = ⊎.inj₂ $ Data.List.concat $ inj₂s x
-    errs = ⊎.inj₁ $ Data.List.concat $ inj₁s x
+    ops = ⊎.inj₂ $ 𝕃.concat $ inj₂s x
+    errs = ⊎.inj₁ $ 𝕃.concat $ inj₁s x
 
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
   decode = {!!}
 
   main : List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
-  main = summ ∘′ Data.List.map decode
+  main = summ ∘′ 𝕃.map decode
 
 tmjLB = tmjLB.main
 
