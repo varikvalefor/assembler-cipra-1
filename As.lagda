@@ -57,7 +57,7 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
     ins : A
 
 Err : Set
-Err = String
+Err = List String
 
 Bin : Set
 Bin = {!!}
