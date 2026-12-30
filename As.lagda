@@ -63,7 +63,7 @@ tmj₁ : (r : Arch) → List Lerpinsle → String ⊎ List (Midju₁ r Lerpinsle
 tmj₁ = {!!}
 
 tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → String ⊎ List (Midju₁ r Opcode)
-tmjLB r = {!!} ∘′ Data.List.map (decode)
+tmjLB r = {!!} ∘′ Data.List.map decode
   where
   decode : Midju₁ r Lerpinsle → String ⊎ List (Midju₁ r Opcode)
   decode = {!!}
