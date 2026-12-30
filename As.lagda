@@ -4,6 +4,9 @@ open import Function
     _∘′_;
     _$_
   )
+  renaming (
+    _|>_ to _▹_
+  )
 open import Data.Nat
   using (
     ℕ
@@ -42,12 +45,12 @@ record Midju₁ {a} (A : Set a) : Set a where
 Bin : Set
 Bin = {!!}
 
-tmj₁ : List Lerpinsle → List (Midju₁ Lerpinsle)
+tmj₁ : List Lerpinsle → String ⊎ List (Midju₁ Lerpinsle)
 tmj₁ = {!!}
 
 tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Σ ℕ 𝔽)
 tmjLB = {!!}
 
 as : List Lerpinsle → String ⊎ Bin
-as = {!!} ∘′ tmjLB ∘′ tmj₁
+as = λ l → tmj₁ l ▹_ $ Data.Sum.[_,_]′ Data.Sum.inj₁ $ Data.Sum.[_,_]′ Data.Sum.inj₁ {!!} ∘′ tmjLB
 \end{code}
