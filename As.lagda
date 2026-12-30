@@ -56,19 +56,22 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
     tcita : Lerpinsle
     ins : A
 
+Err : Set
+Err = String
+
 Bin : Set
 Bin = {!!}
 
-tmj₁ : (r : Arch) → List Lerpinsle → String ⊎ List (Midju₁ r Lerpinsle)
+tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
 
-tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → String ⊎ List (Midju₁ r Opcode)
+tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
 tmjLB r = {!!} ∘′ Data.List.map decode
   where
-  decode : Midju₁ r Lerpinsle → String ⊎ List (Midju₁ r Opcode)
+  decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
   decode = {!!}
 
-as : Arch → List Lerpinsle → String ⊎ Bin
+as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
   where
   open RawMonad (⊎CL.monad _ _)
