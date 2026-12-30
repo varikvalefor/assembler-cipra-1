@@ -101,12 +101,12 @@ module tmjLB (r : Arch) where
     errs = ⊎.inj₁ $ 𝕃.concat $ inj₁s x
 
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
-  decode x = Arch.decode r (Midju₁.ins x) >>= ⊎.inj₂ ∘′ tcitygau x
+  decode x = Arch.decode r (Midju₁.ins x) >>= ⊎.inj₂ ∘′ tcitygau
     where
     open RawMonad (⊎CL.monad _ _)
-    tcitygau : Midju₁ r Lerpinsle → List Opcode → List $ Midju₁ r Opcode
-    tcitygau _ 𝕃.[] = 𝕃.[]
-    tcitygau x (z 𝕃.∷ zs) = record {tcita = Midju₁.tcita x; ins = z} 𝕃.∷ 𝕃.map f zs
+    tcitygau : List Opcode → List $ Midju₁ r Opcode
+    tcitygau 𝕃.[] = 𝕃.[]
+    tcitygau (z 𝕃.∷ zs) = record {tcita = Midju₁.tcita x; ins = z} 𝕃.∷ 𝕃.map f zs
       where
       f = λ x → record {tcita = Maybe.nothing; ins = x}
     
