@@ -66,10 +66,12 @@ tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
 
 tmjLB : (r : Arch) → List (Midju₁ r Lerpinsle) → Err ⊎ List (Midju₁ r Opcode)
-tmjLB r = {!!} ∘′ Data.List.map decode
+tmjLB r = summ ∘′ Data.List.map decode
   where
   decode : Midju₁ r Lerpinsle → Err ⊎ List (Midju₁ r Opcode)
   decode = {!!}
+  summ : List $ _ ⊎ _ → Err ⊎ List _
+  summ = {!!}
 
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} <=< tmjLB r <=< tmj₁ r
