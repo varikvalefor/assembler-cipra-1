@@ -14,9 +14,17 @@ open import Data.Fin
   renaming (
     Fin to 𝔽
   )
+open import Data.Sum
+  using (
+    _⊎_
+  )
 open import Data.List
   using (
     List
+  )
+open import Data.String
+  using (
+    String
   )
 open import Data.Product
   using (
@@ -37,7 +45,7 @@ Bin = {!!}
 tmj₁ : List Lerpinsle → List (Midju₁ Lerpinsle)
 tmj₁ = {!!}
 
-tmjLB : List (Midju₁ Lerpinsle) → List (Midju₁ $ Σ ℕ 𝔽)
+tmjLB : List (Midju₁ Lerpinsle) → String ⊎ List (Midju₁ $ Σ ℕ 𝔽)
 tmjLB = {!!}
 
 as : List Lerpinsle → Bin
