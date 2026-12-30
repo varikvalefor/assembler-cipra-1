@@ -67,7 +67,7 @@ inj₂s : ∀ {a b} → {A : Set a} → {B : Set b}
       → List $ A ⊎ B
       → List B
 inj₂s 𝕃.[] = {!!}
-inj₂s (⊎.inj₁ x 𝕃.∷ xs) = {!!}
+inj₂s (⊎.inj₁ x 𝕃.∷ xs) = inj₂s xs
 inj₂s (⊎.inj₂ x 𝕃.∷ xs) = {!!}
 \end{code}
 
