@@ -7,10 +7,6 @@ open import Data.List
   using (
     List
   )
-open import Data.String
-  using (
-    String
-  )
 
 Lerpinsle : Set
 Lerpinsle = List ℕ
