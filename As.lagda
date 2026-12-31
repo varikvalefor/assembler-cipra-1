@@ -139,7 +139,9 @@ module tmjLB (r : Arch) where
   -- ^ TODO: .i xu la'oi .map. banzuka fi tu'a la'o zoi. c.j .zoi.
 
 tmjLB = tmjLB.main
+\end{code}
 
+\begin{code}
 as : Arch → List Lerpinsle → Err ⊎ Bin
 as r = {!!} ∘′ tmjLB r <=< tmj₁ r
   where
