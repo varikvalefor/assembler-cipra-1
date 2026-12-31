@@ -108,7 +108,9 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
 \begin{code}
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
+\end{code}
 
+\begin{code}
 module tmjLB (r : Arch) where
   summ : let X = Err ⊎ List (Midju₁ r Opcode) in
          List X → X
