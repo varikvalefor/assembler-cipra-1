@@ -95,7 +95,9 @@ Bin = {!!}
 record Arch : Set where
   field
     decode : Lerpinsle → Err ⊎ List Opcode
+\end{code}
 
+\begin{code}
 record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
   field
     tcita : Maybe Lerpinsle
