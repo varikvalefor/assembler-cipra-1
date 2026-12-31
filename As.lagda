@@ -74,7 +74,9 @@ inj₂s (⊎.inj₂ x 𝕃.∷ xs) = x 𝕃.∷ inj₂s xs
 \begin{code}
 Lerpinsle : Set
 Lerpinsle = List ℕ
+\end{code}
 
+\begin{code}
 Err : Set
 Err = List String
 
