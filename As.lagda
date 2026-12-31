@@ -84,7 +84,9 @@ Err = List String
 \begin{code}
 Opcode : Set
 Opcode = Σ ℕ 𝔽
+\end{code}
 
+\begin{code}
 Bin : Set
 Bin = {!!}
 
