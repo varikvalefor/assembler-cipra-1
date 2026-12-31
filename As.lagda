@@ -103,7 +103,9 @@ record Midju₁ {a} (r : Arch) (A : Set a) : Set a where
     tcita : Maybe Lerpinsle
     ins : A
     idx : ℕ
+\end{code}
 
+\begin{code}
 tmj₁ : (r : Arch) → List Lerpinsle → Err ⊎ List (Midju₁ r Lerpinsle)
 tmj₁ = {!!}
 
