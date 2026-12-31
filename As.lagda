@@ -79,7 +79,9 @@ Lerpinsle = List ℕ
 \begin{code}
 Err : Set
 Err = List String
+\end{code}
 
+\begin{code}
 Opcode : Set
 Opcode = Σ ℕ 𝔽
 
