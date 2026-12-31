@@ -89,7 +89,9 @@ Opcode = Σ ℕ 𝔽
 \begin{code}
 Bin : Set
 Bin = {!!}
+\end{code}
 
+\begin{code}
 record Arch : Set where
   field
     decode : Lerpinsle → Err ⊎ List Opcode
